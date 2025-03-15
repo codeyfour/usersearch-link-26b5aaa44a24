@@ -21,11 +21,11 @@ hermit:
   name: Hermit C2
   url: https://github.com/hideckies/hermit
   desc: A command and control framework.
-ihunt:
-  name: ihunt
-  url: https://github.com/hideckies/ihunt
-  desc: Information gathering tool.
 lolgen:
   name: LOLGEN
   url: https://lolgen.hdks.org/
   desc: Living Off The Land Payload Generator.
+exploit_sensei:
+  name: Exploit Sensei
+  url: https://github.com/hideckies/exploit-sensei
+  desc: LLM-powered Exploitation Recommendation Tool.
