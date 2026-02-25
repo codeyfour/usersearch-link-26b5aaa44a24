@@ -1,3 +1,8 @@
+---
+search:
+    exclude: true
+---
+
 # Introduction
 
 <img src="./assets/images/logo.png" alt="Logo" width="128" />

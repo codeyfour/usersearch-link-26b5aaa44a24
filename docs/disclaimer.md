@@ -1,3 +1,8 @@
+---
+search:
+    exclude: true
+---
+
 # Disclaimer
 
 Exploit Notes is only for educational purpose or penetration testing, not attacking servers that you're not authorized.  

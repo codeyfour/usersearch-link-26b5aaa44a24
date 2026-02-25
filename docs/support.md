@@ -1,3 +1,8 @@
+---
+search:
+    exclude: true
+---
+
 # Support
 
 ## Help Sustain Independent Security Research

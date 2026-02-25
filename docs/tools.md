@@ -1,3 +1,8 @@
+---
+search:
+    exclude: true
+---
+
 # Tools
 
 Security/hacking tools by Exploit Notes aurthors.

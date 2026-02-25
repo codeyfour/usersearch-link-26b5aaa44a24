@@ -1,3 +1,8 @@
+---
+search:
+    exclude: true
+---
+
 # Privacy Policy
 
 Last updated: July 30, 2023
