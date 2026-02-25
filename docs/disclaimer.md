@@ -1,6 +1,6 @@
 # Disclaimer
 
-Exploit Notes are only for educational purpose or penetration testing, not attacking servers that you're not authorized.  
+Exploit Notes is only for educational purpose or penetration testing, not attacking servers that you're not authorized.  
 This site will not take any responsibility even if you attack the server illegally or cause damage unintentionally.  
 Please use the contents at your own risk.  
 

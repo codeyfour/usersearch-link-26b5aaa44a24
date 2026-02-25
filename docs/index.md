@@ -36,11 +36,11 @@ I'm not a security expert, just an enthusiast, so the contents are not necessari
 To use Exploit Notes locally, run the following command:
 
 ```sh
-git clone https://github.com/hdks-bug/exploit-notes.git
-cd exploit-notes
+git clone https://github.com/hdks-bug/exploitnotes.git
+cd exploitnotes
 python3 -m venv .venv
 source .venv/bin/activate
 pip3 install -r requirements.txt
-mkdocs serve
+zensical serve
 ```
 

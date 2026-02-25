@@ -1,14 +1,15 @@
 {% extends "base.html" %}
 
+{% block announce %}
+  <div>
+    <p>The URL for Exploit Notes has changed from <a href="https://exploit-notes.hdks.org">https://exploit-notes.hdks.org</a> to <a href="https://exploitnotes.org">https://exploitnotes.org</a>. Please update your bookmarks accordingly!</p>
+  </div>
+{% endblock %}
+
 {% block content %}
   {{ super() }}
 
   <div style="margin-top: 4em; margin-bottom: 4em; display: flex; flex-direction: column; align-items: center;">
-    <script
-        async
-        type="text/javascript"
-        src="//cdn.carbonads.com/carbon.js?serve=CWYDE53L&placement=exploit-noteshdksorg&format=cover"
-        id="_carbonads_js"
-    ></script>
+    <script async type="text/javascript" src="//cdn.carbonads.com/carbon.js?serve=CWYDE53L&placement=exploitnotesorg&format=cover" id="_carbonads_js"></script>
   </div>
 {% endblock %}
